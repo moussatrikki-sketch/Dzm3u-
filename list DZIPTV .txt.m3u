@@ -7,6 +7,10 @@ http://edge01.cdn.omxx.net/live/ar/ae/admedia/nat_geo/tracks-v1a1/playlist.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary",National Geographic Wild Middle East (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk@MiddleEast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Documentary",BBC Earth Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentary",Love Nature HD (1080p)
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" group-title="Documentary",Travel Channel EMEA (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-id="aljazera doc" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="Documentary",Aljazera DOC
@@ -93,7 +97,7 @@ http://185.9.2.18/chid_218/index.m3u8
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:-1 tvg-id="AlMaghribia.ma@SD" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="Maroc",Al Maghribia (1080p)
 http://185.9.2.18/chid_204/index.m3u8
-#EXTINF:-1 tvg-id="MAGHRIBIA NEWS",MAGHRIBIA NEWS HD
+#EXTINF:-1 tvg-id="MAGHRIBIA NEWS" group-title="Maroc",MAGHRIBIA NEWS HD
 http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Maroc",Arryadia (720p)
 http://149.100.11.252:8000/play/a065/index.m3u8
@@ -1474,8 +1478,6 @@ https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
 http://edge02.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_1/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="starzlay sport",starzlay sport 2
 http://edge02.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_2/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Algeria - الجزائر",DZ| ECHOROUK TV HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/535726.m3u8
 #EXTINF:-1 group-title="Algeria - الجزائر",DZ| EL HEDDAF HD
 http://sa.xurvani.cfd:80/live/40737595/65790382/535729.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" group-title="Iran",IRIB 1 (1080p)
@@ -1506,7 +1508,7 @@ https://m3u8-byte.alwaysdata.net/live/10.m3u8
 https://m3u8-byte.alwaysdata.net/live/16.m3u8
 #EXTINF:-1 tvg-id="KSASports4.sa@SD" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Sports",KSA Sports 4 (1080p)
 https://m3u8-byte.alwaysdata.net/live/17.m3u8
-#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD" tvg-logo="https://i.imgur.com/Xoeeogw.png" group-title="News",LuaLua TV (1080p)
+#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD" tvg-logo="https://i.imgur.com/Xoeeogw.png" group-title="Koweït",LuaLua TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="AR | ALGERIA",TV3 (Algeria) (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
@@ -1612,33 +1614,33 @@ http://sa.xurvani.cfd:80/live/40737595/65790382/725889.m3u8
 http://sa.xurvani.cfd:80/live/40737595/65790382/725856.m3u8
 #EXTINF:-1 group-title="Osn - او اس ان",OSN TLC
 http://sa.xurvani.cfd:80/live/40737595/65790382/725871.m3u8
-#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Entertainment",Alrai TV (1080p)
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Koweït",Alrai TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
-#EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="General",beIN 4K (2160p)
+#EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="BEIN SPORTS",beIN 4K (2160p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 tvg-id="CBC.eg@SD" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="General",CBC (Egypt) (1080p)
+#EXTINF:-1 tvg-id="CBC.eg@SD" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="Egypt",CBC (Egypt) (1080p)
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
-#EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Series",CBC Drama (720p)
+#EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Egypt",CBC Drama (720p)
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
-#EXTINF:-1 tvg-id="CBCSofra.eg@SD" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="Lifestyle",CBC Sofra (720p)
+#EXTINF:-1 tvg-id="CBCSofra.eg@SD" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="Egypt",CBC Sofra (720p)
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
-#EXTINF:-1 tvg-id="DMC.eg@SD" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="General",DMC (720p)
+#EXTINF:-1 tvg-id="DMC.eg@SD" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="Egypt",DMC (720p)
 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
-#EXTINF:-1 tvg-id="DMCDrama.eg@SD" tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="Series",DMC Drama (720p)
+#EXTINF:-1 tvg-id="DMCDrama.eg@SD" tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="Egypt",DMC Drama (720p)
 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
-#EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="News",Extra Live (1080p)
+#EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="Egypt",Extra Live (1080p)
 http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
-#EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="News",Extra News (1080p)
+#EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="Egypt",Extra News (1080p)
 http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
-#EXTINF:-1 tvg-id="FajerTV1.ps@SD" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="General",Fajer TV 1 (1080p)
+#EXTINF:-1 tvg-id="FajerTV1.ps@SD" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="Palestine",Fajer TV 1 (1080p)
 https://e.siar.us/live/ozfest.m3u8
-#EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Entertainment",Fujairah TV (720p)
+#EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Sharjha",Fujairah TV (720p)
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RotanaFMKSA.sa@SD" tvg-logo="https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png" group-title="Music",Rotana FM KSA (720p)
+#EXTINF:-1 tvg-id="RotanaFMKSA.sa@SD" tvg-logo="https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png" group-title="ROTANA",Rotana FM KSA (720p)
 rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284
-#EXTINF:-1 tvg-id="RotanaRadioJordanStudio.jo@SD" tvg-logo="https://i.imgur.com/xGDjlp5.png" group-title="Undefined",Rotana Radio Jordan Studio (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="RotanaRadioJordanStudio.jo@SD" tvg-logo="https://i.imgur.com/xGDjlp5.png" group-title="ROTANA",Rotana Radio Jordan Studio (1080p) [Not 24/7]
 http://45.63.116.205/hls/stream1.m3u8
-#EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="Undefined",Rotana Tarab Jordan City View (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="ROTANA",Rotana Tarab Jordan City View (720p) [Not 24/7]
 http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 1 SD
 http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340988&extension=ts
@@ -1652,3 +1654,43 @@ http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340985&
 http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340984&extension=ts
 #EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 6 SD
 http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1340983&extension=ts
+#EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="Maroc",2M (576p)
+http://185.9.2.18/chid_218/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="Yémen",AIC TV (576p)
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="Yémen",Al Masirah (720p) [Not 24/7]
+https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="Yémen",Al Masirah Mubacher (642p) [Not 24/7]
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egypt",Al Qahera News (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="OSN",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+#EXTINF:-1 tvg-id="AlSharqiya.iq@SD" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="Iraq",Al Sharqiya (1080p)
+http://185.9.2.18/chid_144/index.m3u8
+#EXTINF:-1 tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="Sharjha",Al Sharqiya Min Kabla (1080p)
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="General",Al-Bawadi TV (720p)
+http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="Yémen",Al-Hawyah (576p)
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Iraq",Alshahed TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
+#EXTINF:-1 tvg-id="Althania.sy@SD" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg" group-title="SYRIA",Althania (1080p)
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="Tunisie",Attessia TV (576p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="AR | ALGERIA",Berbere TV (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn@SD" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="Tunisie",Elhiwar Ettounsi TV (720p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
+#EXTINF:-1 tvg-id="HannibalTV.tn@SD" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="Tunisie",Hannibal TV (720p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
+#EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="Tunisie",Tunisna TV (576p)
+http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="France",Canal+ Foot
+http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="RMCSport1.fr@SD" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="France",RMC Sport 1 (1080p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="France",Canal+ Docs (720p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
