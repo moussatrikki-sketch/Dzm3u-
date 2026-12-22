@@ -953,60 +953,6 @@ https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2
 https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F079%2Findex.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="BIEN",bein drama
 https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F078%2Findex.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD UNA HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654543.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DOS HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654542.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD TRES HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654541.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD CUATRO HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654540.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD CINCO HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654539.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD SEIS HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654538.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD SIETE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654537.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD OCHO HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654536.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD NUEVE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654535.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DIEZ HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654534.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD ONCE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654533.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DOCE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654532.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD TRECE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654531.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD CATORCE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654530.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD QUINCE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654529.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DIECISÉIS HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654528.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DIECISIETE HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654527.m3u8
-#EXTINF:-1 group-title="TOD VIP - الترفيهية",TOD| TOD DIECIOCHO HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/654526.m3u8
-#EXTINF:-1 group-title="STC",ٍSTC TV Sport 1
-http://sa.xurvani.cfd:80/live/40737595/65790382/597714.m3u8
-#EXTINF:-1 group-title="STC",STC TV Sport 2
-http://sa.xurvani.cfd:80/live/40737595/65790382/603724.m3u8
-#EXTINF:-1 group-title="STC",STC TV Sport 3
-http://sa.xurvani.cfd:80/live/40737595/65790382/722157.m3u8
-#EXTINF:-1 group-title="STC",STC TV Sport 4
-http://sa.xurvani.cfd:80/live/40737595/65790382/723253.m3u8
-#EXTINF:-1 group-title="STC",STC THMANYAH
-http://sa.xurvani.cfd:80/live/40737595/65790382/715226.m3u8
-#EXTINF:-1 group-title="STC",STC TV Cinema
-http://sa.xurvani.cfd:80/live/40737595/65790382/603812.m3u8
-#EXTINF:-1 group-title="STC",STC TV Drama
-http://sa.xurvani.cfd:80/live/40737595/65790382/603814.m3u8
-#EXTINF:-1 group-title="STC",STC TV Family
-http://sa.xurvani.cfd:80/live/40737595/65790382/603813.m3u8
-#EXTINF:-1 group-title="STC",STC PLAY EWC
-http://sa.xurvani.cfd:80/live/40737595/65790382/715225.m3u8
 #EXTINF:-1 group-title="[AR] ALWAN SPORT",DZIPV - ALWAN SPORT 1 HD
 http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/1276540.m3u8
 #EXTINF:-1 group-title="Sports",Fs1
@@ -1037,16 +983,6 @@ http://92.114.85.87:8002/play/a00f/index.m3u8
 http://92.114.85.87:8002/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="ElevenSports4.pl@SD" tvg-logo="https://i.imgur.com/SEKXaAW.png" group-title="Sports",Eleven Sports 4 (1080p)
 http://92.114.85.87:8002/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="Sports",DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports",DSports (1080p)
-http://38.187.7.252:8000/play/a03d/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",DD Sports (1080p)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",DD Sports HD (1080p)
-https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1 tvg-id="CDNDeportes.do@SD" tvg-logo="https://i.imgur.com/yU5LqTL.png" group-title="Sports",CDN Deportes (720p) [Not 24/7]
-https://hls.tvabierta.net/hls/036.m3u8
 #EXTINF:-1 tvg-id="LIVEFOOTBALL" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/real_madrid_tv.png" group-title="Sports",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/milan_tv.png" group-title="Sports",Milan TV
@@ -1057,10 +993,6 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 http://45.228.234.30:16000/play/a03h/index.m3u8
 #EXTINF:-1 tvg-id="Futbol.tj@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/futbol.png" group-title="Sports",Futbol
 http://185.121.1.163:8083/FootballHD/index.m3u8
-#EXTINF:-1 tvg-id="DiviSport.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/digi_sport_2.png" group-title="Sports",Digi Sport 1 🇷🇴
-http://91.201.172.14:35005/
-#EXTINF:-1 tvg-id="DiviSport.ua@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/digi_sport_2.png" group-title="Sports",Digi Sport 2
-http://91.201.172.14:35006/
 #EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="Sports",beIN Sports USA (576p)
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports",Digi Sport 1 HD (1080i)
@@ -1071,12 +1003,6 @@ http://92.83.151.161:8808/play/a046/index.m3u8
 http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports",Digi Sport 4 (1080i)
 http://92.83.151.161:8808/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="Sport1.cz@SD" tvg-logo="https://i.imgur.com/X5X3tKC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport1 (Czech Republic)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport2.cz@SD" tvg-logo="https://i.imgur.com/UxflVoU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_sport_2/playlist.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-title="Sports",NBA AntenaPlay (576p)
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1 tvg-id="NBATV.us@SD" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-title="Sports",NBA TV (720p)
@@ -1474,8 +1400,6 @@ https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
 http://edge02.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_1/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="starzlay sport",starzlay sport 2
 http://edge02.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_2/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="AR | ALGERIA",DZ| EL HEDDAF HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/535729.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" group-title="Iran",IRIB 1 (1080p)
 https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB2.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="Iran",IRIB 2 (1080p)
@@ -1510,106 +1434,6 @@ http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-logo="https://i.imgur.com/H5Oi2NS.png" group-title="Yémen",Yemen Shabab Channel (576p)
 http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN yahala
-http://sa.xurvani.cfd:80/live/40737595/65790382/725900.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN yahala Bil Arabi
-http://sa.xurvani.cfd:80/live/40737595/65790382/725899.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Musalsalat 1
-http://sa.xurvani.cfd:80/live/40737595/65790382/725869.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Musalsalat 2
-http://sa.xurvani.cfd:80/live/40737595/65790382/725868.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Art
-http://sa.xurvani.cfd:80/live/40737595/65790382/586567.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN ART AFLAM 1
-http://sa.xurvani.cfd:80/live/40737595/65790382/725906.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN ART AFLAM2
-http://sa.xurvani.cfd:80/live/40737595/65790382/725905.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN ART Hekayat1
-http://sa.xurvani.cfd:80/live/40737595/65790382/725903.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN ART Hekayat2
-http://sa.xurvani.cfd:80/live/40737595/65790382/725902.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN ART CINEMA
-http://sa.xurvani.cfd:80/live/40737595/65790382/725904.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN cinema 1
-http://sa.xurvani.cfd:80/live/40737595/65790382/725866.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN cinema 2
-http://sa.xurvani.cfd:80/live/40737595/65790382/725865.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Alyawm
-http://sa.xurvani.cfd:80/live/40737595/65790382/725867.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN C1
-http://sa.xurvani.cfd:80/live/40737595/65790382/725860.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN MOVIES Premiere
-http://sa.xurvani.cfd:80/live/40737595/65790382/725896.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN MOVIES Hollywood
-http://sa.xurvani.cfd:80/live/40737595/65790382/725857.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN MOVIES ACTION
-http://sa.xurvani.cfd:80/live/40737595/65790382/725897.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Movies Comedy
-http://sa.xurvani.cfd:80/live/40737595/65790382/725887.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Movies  FAMILY
-http://sa.xurvani.cfd:80/live/40737595/65790382/725893.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN eCLUTCH Arabic
-http://sa.xurvani.cfd:80/live/40737595/65790382/725888.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN MTV 00S
-http://sa.xurvani.cfd:80/live/40737595/65790382/725859.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Bloomberg
-http://sa.xurvani.cfd:80/live/40737595/65790382/725861.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Cartoon Network
-http://sa.xurvani.cfd:80/live/40737595/65790382/725877.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN TCM
-http://sa.xurvani.cfd:80/live/40737595/65790382/725894.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Crime
-http://sa.xurvani.cfd:80/live/40737595/65790382/725891.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Discovery HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/725876.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Discovery ID
-http://sa.xurvani.cfd:80/live/40737595/65790382/725875.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Travel
-http://sa.xurvani.cfd:80/live/40737595/65790382/725898.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Motorvision+
-http://sa.xurvani.cfd:80/live/40737595/65790382/725870.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN FAN
-http://sa.xurvani.cfd:80/live/40737595/65790382/725864.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN FATAFEAT
-http://sa.xurvani.cfd:80/live/40737595/65790382/725879.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN FOX NEWS
-http://sa.xurvani.cfd:80/live/40737595/65790382/725855.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Ginx eSports
-http://sa.xurvani.cfd:80/live/40737595/65790382/725862.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Animal Planet HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/725878.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN HG
-http://sa.xurvani.cfd:80/live/40737595/65790382/725874.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Cartoonito
-http://sa.xurvani.cfd:80/live/40737595/65790382/725873.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Discovery Family HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/725892.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Mezze
-http://sa.xurvani.cfd:80/live/40737595/65790382/725872.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Moonbug Kids
-http://sa.xurvani.cfd:80/live/40737595/65790382/725880.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN TURCODRAMA 
-http://sa.xurvani.cfd:80/live/40737595/65790382/725858.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Nickelodeon
-http://sa.xurvani.cfd:80/live/40737595/65790382/725881.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Nick Jr.
-http://sa.xurvani.cfd:80/live/40737595/65790382/725884.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Nicktoons
-http://sa.xurvani.cfd:80/live/40737595/65790382/725883.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Food Network HD
-http://sa.xurvani.cfd:80/live/40737595/65790382/725886.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN NOW LOCAL 2
-http://sa.xurvani.cfd:80/live/40737595/65790382/725885.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Safwah
-http://sa.xurvani.cfd:80/live/40737595/65790382/725863.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN Showcase
-http://sa.xurvani.cfd:80/live/40737595/65790382/725890.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN  Showcase Classics
-http://sa.xurvani.cfd:80/live/40737595/65790382/725889.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN TFC
-http://sa.xurvani.cfd:80/live/40737595/65790382/725856.m3u8
-#EXTINF:-1 group-title="Osn - او اس ان",OSN TLC
-http://sa.xurvani.cfd:80/live/40737595/65790382/725871.m3u8
 #EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Koweït",Alrai TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="BEIN SPORTS",beIN 4K (2160p)
@@ -1692,3 +1516,85 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El-Heddaf TV (1080p)
 http://ar.ycncdn.online/live/022/index.m3u8
+#EXTINF:-1 tvg-id="FajerTV1.ps@SD" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="Palestine",Fajer TV 1 (1080p)
+https://balance.footballii.ir/hls2/ozfest.m3u8
+#EXTINF:-1 group-title="BEIN SPORTS",BEIN SPORT 1 FR
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/tracks-a1/index.fmp4.m3u8
+#EXTINF:-1 group-title="BEIN SPORTS",BEIN SPORT 2 FR
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports",Premier Sports 1 (1080p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports",Inter TV (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport SD (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport2.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport 2 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport 3 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport6.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport 6 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports",A Spor SD (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Sports",HTSpor TV (1080p)
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsFirstTV.us@SD" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Sports",Sports First TV (1080p)
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+#EXTINF:-1 tvg-id="FoxSports2.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Sports",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-id="PremierSports2.ie@SD" tvg-logo="https://i.imgur.com/Fx1n84p.png" group-title="Sports",Premier Sports 2 (720p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="Sports",Lazio Style Channel HD (720p)
+https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport4.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport 4 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport5.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png" group-title="Sports",Ziggo Sport 5 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport1.ro@SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="Sports",Prima Sport 1 (576p)
+http://91.235.165.117:8001/play/a07x/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport2.ro@SD" tvg-logo="https://i.imgur.com/hROcepe.png" group-title="Sports",Prima Sport 2 (576p)
+http://91.235.165.117:8001/play/a07y/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport3.ro@SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802" group-title="Sports",Prima Sport 3 (576p)
+http://91.235.165.117:8001/play/a07z/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Sports",Prima Sport 4 (576p)
+http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755" group-title="Sports",Sport Extra (576p)
+http://91.235.165.117:8001/play/a087/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@France" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="France",beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa@SD" tvg-logo="https://i.imgur.com/dWNbCyx.png" group-title="Sports",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-id="PrimaSport4.ro@HD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Sports",Prima Sport 4 HD
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="MBC",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="MBC",MBC+ Power (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="OSN",OSN Movies Action (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="OSN",OSN Movies Hollywood (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="OSN",OSN Mezze (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="OSN",OSN Family (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="OSN",OSN Yahala (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="OSN",OSN Yahala Bil Arabi (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="OSN",OSN Series Prime (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="OSN",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="MBC2.ae@SD" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="MBC",MBC 2 (1080p)
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae@SD" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="MBC",MBC Action (1080p)
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="OSN",Zee Alwan (1080p)
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
+#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-logo="https://i.imgur.com/jMwZp7z.png" group-title="France",La Une (1080p)
+http://41.205.93.154/LA-UNE/index.m3u8
+#EXTINF:-1 tvg-id="Tipik.be@SD" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="France",Tipik (1080p)
+http://41.205.93.154/TIPIK/index.m3u8
