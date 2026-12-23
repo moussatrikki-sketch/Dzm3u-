@@ -1770,3 +1770,25 @@ https://korhls.persiana.live/hls/stream.m3u8
 https://latinohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaPlus.fr@SD" tvg-logo="https://i.imgur.com/0xttibX.png" group-title="Iran",Persiana Plus
 https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 1 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="BIEN",beIN MOVIES 2
+http://ar.ycncdn.online/live/077/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="BIEN",beIN MOVIES 3
+http://ar.ycncdn.online/live/078/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="BIEN",beIN MOVIES 4
+http://ar.ycncdn.online/live/079/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="BIEN",beIN MOVIES 1
+http://ar.ycncdn.online/live/076/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="BIEN",beIN Séries
+http://ar.ycncdn.online/live/080/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="BIEN",beIN Séries
+http://ar.ycncdn.online/live/082/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="BIEN",beIN drama
+http://ar.ycncdn.online/live/072/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="BIEN",fatafeat
+http://ar.ycncdn.online/live/073/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="BIEN",beIN Gourmet
+http://ar.ycncdn.online/live/074/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="BIEN",JEEM
+http://ar.ycncdn.online/live/075/index.m3u8
