@@ -57,8 +57,6 @@ http://ar.ycncdn.online/live/090/index.m3u8
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="AR | ALGERIA",Amou Yazid TV (576p)
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El-Heddaf TV (1080p)
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="AR | ALGERIA",Echorouk TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="AR | ALGERIA",Echorouk News (1080p)
@@ -402,109 +400,109 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasrDrama.sa@SD" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="MBC",MBC Masr Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:0 group-title="Shahid",Aflam
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Aflam
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx001/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",Movies Action
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Movies Action
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",Movies Thriller
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Movies Thriller
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
 #EXTINF:0 group-title="Shahid",العربية الحدث
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
-#EXTINF:0 group-title="Shahid",الشرق
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الشرق
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/Index.m3u8
-#EXTINF:0 group-title="Shahid",كامل العدد
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",كامل العدد
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx022/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",جاك العلم
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",جاك العلم
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx005/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",مالك بالطويلة
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",مالك بالطويلة
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx032/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",الفريج
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الفريج
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx034/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",باب الحارة
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",باب الحارة
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx010/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",مرايا
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",مرايا
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx008/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",الكبير اوي
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الكبير اوي
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx013/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",طاش
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",طاش
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx014/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",سيلفي
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",سيلفي
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/2a0f4768f7fa42ed813674628b487e95/index.m3u8
-#EXTINF:0 group-title="Shahid",سكة سفر
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",سكة سفر
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/40031eca7be34c4ea9744bf067f4fefa/index.m3u8
-#EXTINF:0 group-title="Shahid",اللعبة
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",اللعبة
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx014/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",العاصوف
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",العاصوف
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx003/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",ناصر القصبي
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",ناصر القصبي
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/20e003242d244710bfe9ca0fd2b94d00/index.m3u8
-#EXTINF:0 group-title="Shahid",مسرح مصر
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",مسرح مصر
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx009/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",رمضان معنا مسلسلات
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",رمضان معنا مسلسلات
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/0ef83323c0374a1187c182645db2a45f/index.m3u8
-#EXTINF:0 group-title="Shahid",رامز
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",رامز
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx031/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",Alarabia
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Alarabia
 #EXTGRP:Shahid
 https://shd-gcp-live.lg.mncdn.com/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8
-#EXTINF:0 group-title="Shahid",Spacetoon
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Spacetoon
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/index.m3u8
-#EXTINF:0 group-title="Shahid",FIFA+
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",FIFA+
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8
-#EXTINF:0 group-title="Shahid",Goal Zone
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Goal Zone
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/18cffab0757d448ca6c1a686d330b346/index.m3u8
-#EXTINF:0 group-title="Shahid",Unbeaten
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Unbeaten
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-unbeaten/b912825e16d6b489e6b545aee1739ee5/index.m3u8
-#EXTINF:0 group-title="Shahid",مواعيد الاندلس
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",مواعيد الاندلس
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx036/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",ذكريات
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",ذكريات
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
-#EXTINF:0 group-title="Shahid",اقرأ
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",اقرأ
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-iqraa/71b9601f8a91d79a78a02f86ae378d88/index.m3u8
-#EXTINF:0 group-title="Shahid",الحصن
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الحصن
 #EXTGRP:Shahid
 https://shls-live-enc.edgenextcdn.net/out/v1/9747e20a05794a14b0cfccd7c621dd00/index.m3u8
-#EXTINF:0 group-title="Shahid",قصص الاقران للصغار
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",قصص الاقران للصغار
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx037/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",القرآن الكريم
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",القرآن الكريم
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx016/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",رجال في الاسلام
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",رجال في الاسلام
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx035/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",قيم اسلامية
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",قيم اسلامية
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx040/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",سفرة رمضان
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",سفرة رمضان
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx038/1080p-d/index.m3u8
 #EXTINF:0 group-title="Shahid",الثقافية
@@ -2025,3 +2023,15 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Twentyseven.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png" group-title="Italie" http-user-agent="HbbTV/1.6.1",Twentyseven HD (1080p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 1 S2
+http://204.10.163.249:46059/7bfae5ab/Y1hRWmlvc3QrMnNDV1VkN29QaFVncXVLYVdaRENnN2gvVDk0SWhuUXFiNzRaYjR6K1pnd1RUTUwwMXNMVkYzKzJreXUyeUtkbWZUbGJwZHBsRkJyZXdyU3RMNlBTZ0N4a25RREM1SXh0R3M9
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 2 S2
+http://185.177.228.168:49822/7bfae5ab/cXVWZU00aUJzNTl4SVJycndVQms1c21SS21oMzlpY0hpMUpFYzQ3QmJTUzYzRytQWTJiZ2U3MW9HTVptYThZRmJEblBtTW1sL25PVER1NWVzNnVGc29IU2ZMQTR2SHFwZ3FabDdDU3dsdzg9
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 3 S2
+http://79.182.67.81:46107/7bfae5ab/bXhDbHpkTlQ1QXVqblV3V2tFTFhGVWVWcDFqUTNBeHgzUlVzTjBQL3IrSUc0WThWa3dBcFdWQXhkd0VtcFVJWER1MzdNSXlaNURFY25SZjZWZWlaMy96bXl1STduK2djQjNla3BiLzh4ZFU9
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 4 S2
+http://185.149.233.47:50163/7bfae5ab/SnhLeW1QdFllTzBXeUNhaW0rcnk2THlvelozamJRWEo0cjNtQ1VxTGYzUlpsQVJZelAySElrem9PQytYSWZtL0VBbWZlaW1mdkRldFNXR200cE9iMFpiM2M5eHdHdnlvYVM0cEFvUXhuZXM9
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 5 S2
+http://185.149.233.47:50163/7bfae5ab/TmdBL1hacWROSTRQMEVmVHErZktVb1E4anRWdTg4aXBvb0hMZGlBL3dRaWtZNlNsY3dsYzIweURIUERReVA4WldzL1RsVHRYUDhlb3p5VFhvbzdIVU1kVHUwQWczOFdndllQbUd1MEoyQ0E9
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 6 S2
+http://79.182.67.81:46107/7bfae5ab/a1RFRVNhbUN4NThGakZSUlEramw0QXpBRm5Ub2VxTCtIL3gycm9MT0kwdnV6cXBRRjVqeFVqUnVEY3RKWDdqdXR3OGRvOTVGaGY4anNuWUJ2RllobEZzb20wZGMzNWg4SnFHT0x5YUJtWWs9
