@@ -741,7 +741,7 @@ http://79.182.67.81:46107/7bfae5ab/a1RFRVNhbUN4NThGakZSUlEramw0QXpBRm5Ub2VxTCtIL
 http://79.182.67.11:55876/7bfae5ab/Y3ltL0FwcnVjM0FYTWFXVFlOVUIzdkxXSjIxbEtQNG96WTZjaFg5dkVWaDAzRFMzdGpUa3FFYk83WWRnUEtRSFNnM0gyR1ExSWJwdmttTWNTSCtlVWRpVjFqQmVlYXZFSUg2WnV2N0xiUTQ9
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="BIEN",Star World Middle East (720p)
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 1 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 1 SD
 http://149.57.87.169:12222/7bfae5ab/VDhIaXcyRkFKbXVpY0JOelplK3piSWpaWVZZd1dMbHhDYmVtZnJQV2dOUE9iZXJuSXlxTktlajN6S0VmS2pkMCs5bTM3bnkrcFJZSzByb0NrU1pUcGw1L0xVMUptaTFXVXRJUy9oVkE4Q289
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Sports",Fox Sports 1 (720p)
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -1198,15 +1198,15 @@ rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284
 http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="ROTANA",Rotana Tarab Jordan City View (720p) [Not 24/7]
 http://45.63.116.205/hls3/stream1.m3u8
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 2 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 2 SD
 http://81.22.140.40:55571/7bfae5ab/L1hhaHdTZ3RleGY1K3JQeHhwZzdaWGlXMmFOMjVSN09MT2FqenNYa0RmNWRGZWJsTmN3WXN5YnYzNzBoSE9OOU1TZ3BmUU5FbktpdVFxcDZDc205aDMyc3ZVWFBTc3dQdzJnMzc2ZzZqejg9
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 3 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 3 SD
 http://81.22.140.40:55571/7bfae5ab/bGtMSVdkZXQxUnZPb29QdnBDZk1vNWxLaFpiTkFyTE05Z1FnQkRBS0x1N2pjVEl4U21yM1lOd1h5VHNPWGtYL0J1N3ZRRFNMUWlabnpyckpqWmZhWm92Si9NM210MkZSN2N2cUk5MEo2bUU9
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 4 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 4 SD
 http://81.22.140.40:55571/7bfae5ab/blQ3eVVEZHpPMG5sTWFpZUpIRXhNYU5sQVNsWk45VnpQRHFWdFVWem9OajB1MVVmN3dmQ1o2di9SNk5kZlBzdlpzVnhnamRnSkN2UVJySlJIUWVEaGhoSkxnenkzNk03c1J3VnJONWZrNzQ9
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 5 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 5 SD
 http://81.22.140.40:55571/7bfae5ab/YXRLLzNXK0U0NzIxNkhNcWlvbjk5Zm1rbFBpWXZlY0R6RGorM0Z4TXNURFVET045Mk12ZGlSUEV1Ykxpb2dzbitTd1lvSk0wdytDMXBHbkRXNW5GSGxxUitQcnVFeDhIRUl5VlltK2lhbWs9
-#EXTINF:-1 group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 6 SD
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 6 SD
 http://81.22.140.40:55571/7bfae5ab/UTlLSVpKRUJkTExDZHFDcXNYK1JNVGRuN0xRQUJURnhTMDFpaGtNV3poRXVwalVSRUJIaStSK1d4dkh2L2RZTzR2c0s3dGZxWk8wcmlITGZ6a0VxTnRTblhEZkdQOTBnVmRSZHlCSlF3MTQ9
 #EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="Yémen",AIC TV (576p)
 http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
@@ -2213,3 +2213,15 @@ https://ktvlive.online/stream/hls/ch3.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" tvg-logo="https://i.imgur.com/6eQ2nCJ.png" group-title="News",Reuters TV (1080p)
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 1
+http://off22.xelpa.cyou/hls/IWaYHR05HcTBE6-Q10MieBkO2_Rrgcn_psOvix2Ksh9rGIZ3aSmfKxKDHFBsXygaK9HbxefNJn_iwU6TPNEqubkBqcDmABKexWZUpuQh2EjGMyVFJj2Srb2dbU7ODyq7-1jzIHMIf5aDNdXNZbvd7CsclcvDD0kE7yK-a8deG60=.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 2
+http://off22.xelpa.cyou/hls/W4Gz4L8JD5ycH7A78uhsqUBFSQtpbu6hSVzhe0e9oxppxPVMeVEnd9QC0jgHZ8jGYlY_-bd20J2e6w9FHRRKcdoiy9xojOf59NcgHe1S0lttaqYmJiD5-NWC6hdL7pKOK0JAiV4beHhFAhb3wqO5BnCPwpEoWNzTBzH0f9Irnl4=.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 3
+http://off22.xelpa.cyou/hls/RGOWKHLhcwlHLnl-mE79o_ZfXzl9kaGtgeefj42u1leryi9ZCvpc2iu5UsO7NUW8l8ENyCxwfGk7D4P07350a1fJcR_-HHLysMyN0ACWvDpK5CzPcDPtNXQLBjyoRFRMqljICAiqqoxdwC-U9a1xDyvI4plWEkK_Fm3wV6hwYXE=.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 4
+http://off22.xelpa.cyou/hls/UNwWX7hMqJJG7Bt57PcIAcW-YzJbkxX3WxvHk6AA25KzorvfJWrSYt1zmRlUq7YjX5daDhm-Wb4cTOOlg77B5oCcsDiuEXJeegGv-E9io24nWFHYXnSIDDpQ8xiiuuewg6qdbXCkZEzhnCS6ixeRe8W0A3-yUkC-YhbqGswkeDs=.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 5
+http://off22.xelpa.cyou/hls/c4pGFR8j7FDRt9drfPLQAjsFP3WJKOCM03zgaqBH79GI1eXOs65IrRBp_7YQHG1ey6OiCu9N4wJW1_g252QH9IisbpJMKwahtJuqRiHq-DiQr6fLQp9TBsMvlIEfBU1pmFfJ7sDSOf6cuCx36hoUCzhedvHskFf3Dk2SRpH8vaw=.m3u8
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 6
+http://off22.xelpa.cyou/hls/XSL9DwMnlaTzwt6riePlXPuZDJwvOuLXAe08U8mDuKhBP1bMpPSnYWyFxLsIxMYOY_JvPfLBXpXS-wwmZDHDoOYgWb2ceR3S-cuXlXce_BRW3tIqAYLuqcI5VDDI3-C27Lk676RWrlJHspdHqU0FmrOCGBUhvUqbdYPnmjsp_UE=.m3u8
