@@ -61,9 +61,9 @@ https://tv.elyssatv.com/live/master.m3u8
 https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly@SD" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="libya",Libya Al Wataniya (360p)
 https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="alaoula.ma" tvg-name="MA - AL AOULA INTER FHD" tvg-logo="https://go4.pw/AFRICA/MOROCCO/ALOULAHD.png" group-title="Maroc",MA - AL AOULA INTER FHD | 🌟 FREE IPTV WORLD 🌟
+#EXTINF:-1 tvg-id="alaoula.ma" tvg-name="MA - AL AOULA INTER FHD" tvg-logo="https://go4.pw/AFRICA/MOROCCO/ALOULAHD.png" group-title="Maroc",MA - AL AOULA INTER FHD |
 http://sofinet.store:80/195856168121914/2314770066/762553
-#EXTINF:-1 tvg-id="alaoula.ma" tvg-name="MA - AL AOULA FHD ◉" tvg-logo="https://go4.pw/AFRICA/MOROCCO/ALOULAHD.png" group-title="Maroc",MA - AL AOULA FHD ◉ | 🌟 FREE IPTV WORLD 🌟
+#EXTINF:-1 tvg-id="alaoula.ma" tvg-name="MA - AL AOULA FHD ◉" tvg-logo="https://go4.pw/AFRICA/MOROCCO/ALOULAHD.png" group-title="Maroc",MA - AL AOULA FHD ◉
 http://sofinet.store:80/195856168121914/2314770066/1057
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="Maroc",2M
 http://185.9.2.18/chid_218/index.m3u8
@@ -229,8 +229,6 @@ https://live.presstv.co.uk/hls/ifilmen.m3u8
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="News",Aljazeera 540p
 https://live-hls-web-aja-gcp.thehlive.com/AJA/04.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="News",Aljazeera 2 540p
-https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-logo="https://i.imgur.com/LMCcIZ2.png" group-title="News",Al Jazeera Mubasher 24 (1080p)
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-logo="https://i.imgur.com/X80DQvF.png" group-title="News",Al Jazeera Mubasher (1080p)
@@ -347,7 +345,7 @@ https://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8
 #EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",Movies Thriller
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",العربية الحدث
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",العربية الحدث
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الشرق
@@ -443,7 +441,7 @@ https://shd-amg-fast.edgenextcdn.net/tx040/1080p-d/index.m3u8
 #EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",سفرة رمضان
 #EXTGRP:Shahid
 https://shd-amg-fast.edgenextcdn.net/tx038/1080p-d/index.m3u8
-#EXTINF:0 group-title="Shahid",الثقافية
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",الثقافية
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasrUSA.us@SD" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="MBC",MBC Masr USA (1080p)
@@ -454,16 +452,16 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="MBC",MBC+ Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:0 group-title="MBC",MBC 1
+#EXTINF:0 tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1
 #EXTGRP:MBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:0 group-title="Shahid",mtv
+#EXTINF:0 tvg-logo="https://go4.pw/ARABE/shahhid.png" group-title="Shahid",mtv
 #EXTGRP:Shahid
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-#EXTINF:0 group-title="MBC",MBC 4
+#EXTINF:0 tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="MBC",MBC 4
 #EXTGRP:MBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:0 group-title="MBC",MBC 5
+#EXTINF:0 tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="MBC",MBC 5
 #EXTGRP:MBC
 https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:0 group-title="MBC",MBC IRAQ
@@ -535,7 +533,7 @@ http://live2.alalam.ir/alalam.m3u8
 https://live.alissahost.net/hls/test.m3u8
 #EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Egypt",Elsharq TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-logo="https://i.imgur.com/bTR0Huw.png" group-title="General",ERi-TV 1 (576p)
+#EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-logo="https://i.imgur.com/bTR0Huw.png" group-title="Afrique",ERi-TV 1 (576p)
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-id="AlghadeerTV.iq@SD" tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="Iraq",Alghadeer TV (1080p)
 https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
@@ -640,7 +638,7 @@ https://stream.shams.tv/hls/stream.m3u8
 http://ar.ycncdn.online/live/077/index.m3u8
 #EXTINF:-1 tvg-id="RedTVLebanon.lb@HD" tvg-logo="https://i.imgur.com/bWwY885.png" group-title="Lebanon",Red TV Lebanon (1080p)
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleTchad.td@SD" tvg-logo="https://i.imgur.com/udSzfHD.png" group-title="General",Tele Tchad (1080p)
+#EXTINF:-1 tvg-id="TeleTchad.td@SD" tvg-logo="https://i.imgur.com/udSzfHD.png" group-title="Afrique",Tele Tchad (1080p)
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Iraq",Thaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
@@ -723,8 +721,8 @@ http://45.63.116.205/hls4/stream1.m3u8
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Tarab.sa@SD" tvg-logo="https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png" group-title="Shahid",Tarab (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
-#EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="BEIN SPORTS",beIN Sports News (1080p)
-http://79.182.67.11:55876/7bfae5ab/cnZ4SGhLdU1DcTRlVVJrOURYeWJZc3dyeTVrK0xUVm5UREJGWTUwNFRXeGNvZmJSUE9welJ0WjJkRzA0ZjhBbTRLYVR3eUQ5REl2a2tGWnZZekFRWTl6L2NpZlU5VXlEZXdndWZXcVdzYjA9
+#EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="BEIN SPORTS",beIN Sports News
+https://live.kwikmotion.com/bein1live/bein1.smil/bein1publish/bein1_source/chunks.m3u8
 #EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 1 S2
 http://79.182.67.11:55876/7bfae5ab/Z1NENUplTjVPKzRPeHVidm02RS8wWHE3WTIrcWZUQ1hRV1AvbUExOWVjbE5CZnZyZ0RyV00reDZPeGxhRGRjd3NNSmlDVWJ0WHdicFFZTXdnTTBwMUVRRkJadkI2QnpyRGFvZklKNkJCSEk9
 #EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 2 S2
@@ -1176,8 +1174,6 @@ https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
 https://ncdn.telewebion.ir/iribu/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="Iran",Iran International (1080p)
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
-#EXTINF:-1 tvg-id="AdenTV.ye@SD" tvg-logo="https://i.imgur.com/ut3fI8D.png" group-title="Yémen",Aden TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 #EXTINF:-1 tvg-id="KSASports1.sa@SD" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Sports",KSA Sports 1 (1080p)
 https://m3u8-byte.alwaysdata.net/live/9.m3u8
 #EXTINF:-1 tvg-id="KSASports2.sa@SD" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Sports",KSA Sports 2 (1080p)
@@ -1186,8 +1182,6 @@ https://m3u8-byte.alwaysdata.net/live/10.m3u8
 https://m3u8-byte.alwaysdata.net/live/16.m3u8
 #EXTINF:-1 tvg-id="KSASports4.sa@SD" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Sports",KSA Sports 4 (1080p)
 https://m3u8-byte.alwaysdata.net/live/17.m3u8
-#EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-logo="https://i.imgur.com/H5Oi2NS.png" group-title="Yémen",Yemen Shabab Channel (576p)
-http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 #EXTINF:-1 tvg-id="FajerTV1.ps@SD" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="Palestine",Fajer TV 1 (1080p)
 https://e.siar.us/live/ozfest.m3u8
 #EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Sharjha",Fujairah TV (720p)
@@ -1208,16 +1202,12 @@ http://81.22.140.40:55571/7bfae5ab/blQ3eVVEZHpPMG5sTWFpZUpIRXhNYU5sQVNsWk45VnpQR
 http://81.22.140.40:55571/7bfae5ab/YXRLLzNXK0U0NzIxNkhNcWlvbjk5Zm1rbFBpWXZlY0R6RGorM0Z4TXNURFVET045Mk12ZGlSUEV1Ykxpb2dzbitTd1lvSk0wdytDMXBHbkRXNW5GSGxxUitQcnVFeDhIRUl5VlltK2lhbWs9
 #EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",AR - ALWAN SPORT 6 SD
 http://81.22.140.40:55571/7bfae5ab/UTlLSVpKRUJkTExDZHFDcXNYK1JNVGRuN0xRQUJURnhTMDFpaGtNV3poRXVwalVSRUJIaStSK1d4dkh2L2RZTzR2c0s3dGZxWk8wcmlITGZ6a0VxTnRTblhEZkdQOTBnVmRSZHlCSlF3MTQ9
-#EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="Yémen",AIC TV (576p)
-http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 #EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="Yémen",Al Masirah Mubacher (642p) [Not 24/7]
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiya.iq@SD" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="Iraq",Al Sharqiya (1080p)
 http://185.9.2.18/chid_144/index.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="Sharjha",Al Sharqiya Min Kabla (1080p)
 https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="Yémen",Al-Hawyah (576p)
-http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 #EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Iraq",Alshahed TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="France",MGG TV
@@ -1226,8 +1216,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.fr@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="France",Nickelodeon (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-logo="https://i.imgur.com/9Pb8806.png" group-title="AR | ALGERIA",RASD TV (1080i)
-https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="AR | ALGERIA",annahar
+http://ar.ycncdn.online/live/092/index.m3u8
 #EXTINF:-1 tvg-id="FajerTV1.ps@SD" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="Palestine",Fajer TV 1 (1080p)
 https://balance.footballii.ir/hls2/ozfest.m3u8
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Sports",Inter TV (1080p)
@@ -1266,8 +1256,6 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCAction.ae@SD" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="MBC",MBC Action (1080p)
 http://185.9.2.18/chid_378/index.m3u8
-#EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="OSN",Zee Alwan (1080p)
-https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" group-title="France",Nicktoons (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="France",Sony One Blacklist (1080p)
@@ -1408,14 +1396,6 @@ https://korhls.persiana.live/hls/stream.m3u8
 https://latinohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaPlus.fr@SD" tvg-logo="https://i.imgur.com/0xttibX.png" group-title="Iran",Persiana Plus
 https://euhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="BIEN",beIN MOVIES 1
-https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F076%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="BIEN",beIN MOVIES 2
-https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F077%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="BIEN",beIN MOVIES Family
-https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F079%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="BIEN",beIN drama
-https://live-tv-116849026166.europe-west1.run.app/api/stream-proxy?url=http%3A%2F%2Far.ycncdn.online%2Flive%2F078%2Findex.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentary",Animal Planet  (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Documentary",DocuBox
@@ -1446,18 +1426,18 @@ http://ar.ycncdn.online/live/115/index.m3u8
 http://ar.ycncdn.online/live/006900/index.m3u8
 #EXTINF:-1 group-title="Egypt",On sport 2
 http://ar.ycncdn.online/live/007000/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El-Heddaf TV (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="AR | ALGERIA",El bilad
+http://ar.ycncdn.online/live/009/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El Heddaf
 http://ar.ycncdn.online/live/022/index.m3u8
-#EXTINF:-1 tvg-name="DZ - SAMIRA TV ◉  HD" tvg-logo="https://go4.pw/AFRICA/ALGERIA/SAMIRATV-1.png" group-title="AR | ALGERIA",DZ - SAMIRA TV ◉  HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/1031
-#EXTINF:-1 tvg-id="" tvg-name="DZ - ZAHRA TV HD" tvg-logo="https://go4.pw/ARABE/zahra.png" group-title="AR | ALGERIA",DZ - ZAHRA TV HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/286954
-#EXTINF:-1 tvg-id="" tvg-name="DZ - EL FADJR TV HD" tvg-logo="https://go4.pw/ARABE/fadjr+.png" group-title="AR | ALGERIA",DZ - EL FADJR TV HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/49566
-#EXTINF:-1 tvg-id="" tvg-name="DZ - AL HAYAT TV HD" tvg-logo="https://go4.pw/ARABE/alhayat.png" group-title="AR | ALGERIA",DZ - AL HAYAT TV HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/1088873
-#EXTINF:-1 tvg-id="" tvg-name="DZ - AL MAGHARIBIYA HD" tvg-logo="https://go4.pw/ARABE/MAGHRIB.png" group-title="AR | ALGERIA",DZ - AL MAGHARIBIYA HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/223443
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="AR | ALGERIA",Bahia
+http://ar.ycncdn.online/live/014/index.m3u8
+#EXTINF:-1 group-title="AR | ALGERIA",Achorouk News S2
+http://ar.ycncdn.online/live/014/index.m3u8
+#EXTINF:-1 tvg-id="EPG-TV" tvg-name="DZ - ECHOUROUK TV HD ◉ " tvg-logo="https://go4.pw/ARABE/echourouk.png" group-title="AR | ALGERIA",DZ - ECHOUROUK TV HD ◉ | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/1038
+#EXTINF:-1 tvg-id="" tvg-name="DZ - ECHOUROUK NEWS HD" tvg-logo="https://go4.pw/ARABE/echourouknews.png" group-title="AR | ALGERIA",DZ - ECHOUROUK NEWS HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/1035
 #EXTINF:-1 tvg-id="MBCPlusEtisalat.ae@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648" group-title="MBC",MBC+ Etisalat (720p)
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="Maroc",2M (576p)
@@ -1549,14 +1529,14 @@ https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="Aflam.sa@SD" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Shahid",Aflam (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="DZ - SPORT PLUS FHD" tvg-logo="https://go4.pw/AFRICA/sportplus.png" group-title="AR | ALGERIA",DZ - SPORT PLUS FHD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/1520556
-#EXTINF:-1 tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="AR | ALGERIA",annahar
-http://ar.ycncdn.online/live/092/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="AR | ALGERIA",El bilad
-http://ar.ycncdn.online/live/009/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El Heddaf
+#EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-logo="https://i.imgur.com/9Pb8806.png" group-title="AR | ALGERIA",RASD TV (1080i)
+https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="AR | ALGERIA",El-Heddaf TV (1080p)
 http://ar.ycncdn.online/live/022/index.m3u8
+#EXTINF:-1 tvg-name="DZ - SAMIRA TV ◉  HD" tvg-logo="https://go4.pw/AFRICA/ALGERIA/SAMIRATV-1.png" group-title="AR | ALGERIA",DZ - SAMIRA TV ◉  HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/1031
+#EXTINF:-1 tvg-id="" tvg-name="DZ - ZAHRA TV HD" tvg-logo="https://go4.pw/ARABE/zahra.png" group-title="AR | ALGERIA",DZ - ZAHRA TV HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/286954
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Italie",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
 #EXTINF:-1 tvg-id="RaiSport.it@SD" tvg-logo="https://i.imgur.com/6PEevOM.png" group-title="Italie",Rai Sport (1080p)
@@ -1623,10 +1603,10 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-id="itzplay.id" tvg-logo="https://i.imgur.com/7m1lLKh.jpeg" group-title="BEIN SPORTS",beIN Sports Xtra USA
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="AR | ALGERIA",Bahia
-http://ar.ycncdn.online/live/014/index.m3u8
-#EXTINF:-1 group-title="AR | ALGERIA",Achorouk News S2
-http://ar.ycncdn.online/live/014/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DZ - EL FADJR TV HD" tvg-logo="https://go4.pw/ARABE/fadjr+.png" group-title="AR | ALGERIA",DZ - EL FADJR TV HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/49566
+#EXTINF:-1 tvg-id="" tvg-name="DZ - AL HAYAT TV HD" tvg-logo="https://go4.pw/ARABE/alhayat.png" group-title="AR | ALGERIA",DZ - AL HAYAT TV HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/1088873
 #EXTINF:-1 group-title="Movies",Netflix anime
 http://109.120.139.122/s/eyJzaWQiOiIwMWEyYjllMy00OGIwLTc4NjQtYjFhNS0xZjJmMmQ1NjFjMmQiLCJsaWQiOjEsInN0IjoxOTkyLCJrIjoibGl2ZSIsImYiOiJ0cyIsImlwIjoiMTU0LjI1My4xNTIuMTQ5IiwiZXhwIjoxNzk4NDE1MDM5LCJjbXMiOjF9.oB26tfc0ESfvpY_IxXqQtX_dGZyC5RlS6hOWm0FT01A/stream.ts
 #EXTINF:-1 group-title="Movies",Netflix Box office
@@ -1639,10 +1619,10 @@ http://79.182.67.104:12037/7bfae5ab/dWo2cE9iSlgvNmNZRkZCUE9VditWNHF1RE1yNUN4ZXVm
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma@SD" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="Maroc",Medi1TV Maghreb (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
-#EXTINF:-1 tvg-id="EPG-TV" tvg-name="DZ - ECHOUROUK TV HD ◉ " tvg-logo="https://go4.pw/ARABE/echourouk.png" group-title="AR | ALGERIA",DZ - ECHOUROUK TV HD ◉ | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/1038
-#EXTINF:-1 tvg-id="" tvg-name="DZ - ECHOUROUK NEWS HD" tvg-logo="https://go4.pw/ARABE/echourouknews.png" group-title="AR | ALGERIA",DZ - ECHOUROUK NEWS HD | 🌟 FREE IPTV WORLD 🌟
-http://sofinet.store:80/195856168121914/2314770066/1035
+#EXTINF:-1 tvg-id="" tvg-name="DZ - AL MAGHARIBIYA HD" tvg-logo="https://go4.pw/ARABE/MAGHRIB.png" group-title="AR | ALGERIA",DZ - AL MAGHARIBIYA HD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/223443
+#EXTINF:-1 tvg-id="" tvg-name="DZ - SPORT PLUS FHD" tvg-logo="https://go4.pw/AFRICA/sportplus.png" group-title="AR | ALGERIA",DZ - SPORT PLUS FHD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/1520556
 #EXTINF:-1 tvg-id="abudhabi.ae" tvg-name="AE - ABU DHABI TV HD ◉ " tvg-logo="https://go4.pw/ARABE/ABUDHABU.png" group-title="AR | UAE",AE - ABU DHABI TV HD ◉ | 🌟 FREE IPTV WORLD 🌟
 http://sofinet.store:80/195856168121914/2314770066/753
 #EXTINF:-1 tvg-id="DubaiTV.ae" tvg-name="AE - DUBAI TV HD ◉ " tvg-logo="https://go4.pw/ARABE/DUBAI.png" group-title="AR | UAE",AE - DUBAI TV HD ◉ | 🌟 FREE IPTV WORLD 🌟
@@ -2225,3 +2205,38 @@ http://off22.xelpa.cyou/hls/UNwWX7hMqJJG7Bt57PcIAcW-YzJbkxX3WxvHk6AA25KzorvfJWrS
 http://off22.xelpa.cyou/hls/c4pGFR8j7FDRt9drfPLQAjsFP3WJKOCM03zgaqBH79GI1eXOs65IrRBp_7YQHG1ey6OiCu9N4wJW1_g252QH9IisbpJMKwahtJuqRiHq-DiQr6fLQp9TBsMvlIEfBU1pmFfJ7sDSOf6cuCx36hoUCzhedvHskFf3Dk2SRpH8vaw=.m3u8
 #EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="[AR] ALWAN SPORT",alwan 6
 http://off22.xelpa.cyou/hls/XSL9DwMnlaTzwt6riePlXPuZDJwvOuLXAe08U8mDuKhBP1bMpPSnYWyFxLsIxMYOY_JvPfLBXpXS-wwmZDHDoOYgWb2ceR3S-cuXlXce_BRW3tIqAYLuqcI5VDDI3-C27Lk676RWrlJHspdHqU0FmrOCGBUhvUqbdYPnmjsp_UE=.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz@SD" tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="Sports",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro@SD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports",Digi Sport 1 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+#EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Sports",Digi Sport 2 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+#EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports",Digi Sport 3 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+#EXTINF:-1 tvg-id="Sport1.cz@SD" tvg-logo="https://i.imgur.com/X5X3tKC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport1 (Czech Republic)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Sport2.cz@SD" tvg-logo="https://i.imgur.com/UxflVoU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",AXN Movies (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 tvg-id="canalplussport360.fr" tvg-name="FR - CANAL+ 360 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/360_SD.png" group-title="EU | FR | CANAL+ SPORTS",FR - CANAL+ 360 SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/311209
+#EXTINF:-1 tvg-id="canalplussport.fr" tvg-name="FR - CANAL+ SPORT SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORT_HEVC.png" group-title="EU | FR | CANAL+ SPORTS",FR - CANAL+ SPORT SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/56533
+#EXTINF:-1 tvg-id="canalplusfoot.fr" tvg-name="FR - CANAL+ FOOT SD " tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+FOOT.png" group-title="EU | FR | CANAL+ SPORTS",FR - CANAL+ FOOT SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/311118
+#EXTINF:-1 tvg-id="canalpluspremierleague.fr" tvg-name="FR - CANAL+ PREMIER LEAGUE HEVC" tvg-logo="https://go4.pw/FRANCE/canalpre.png" group-title="EU | FR | CANAL+ SPORTS",FR - CANAL+ PREMIER LEAGUE HEVC | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/203880
+#EXTINF:-1 tvg-id="beinsports1.fr" tvg-name="FR - BEIN SPORTS 1 SD " tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_1.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 1 SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/56544
+#EXTINF:-1 tvg-id="beinsports2.fr" tvg-name="FR - BEIN SPORTS 2 SD " tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 2 SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/56543
+#EXTINF:-1 tvg-id="beinsports3.fr" tvg-name="FR - BEIN SPORTS 3 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_3.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 3 SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/56542
+#EXTINF:-1 tvg-id="infosportplus.fr" tvg-name="FR - INFO SPORT SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/INFOSPORT%2B.png" group-title="EU | FR | SPORTS",FR - INFO SPORT SD | 🌟 FREE IPTV WORLD 🌟
+http://sofinet.store:80/195856168121914/2314770066/56530
