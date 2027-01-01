@@ -724,7 +724,7 @@ https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="BEIN SPORTS",beIN Sports News
 https://live.kwikmotion.com/bein1live/bein1.smil/bein1publish/bein1_source/chunks.m3u8
 #EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 1 S2
-http://79.182.67.11:55876/7bfae5ab/Z1NENUplTjVPKzRPeHVidm02RS8wWHE3WTIrcWZUQ1hRV1AvbUExOWVjbE5CZnZyZ0RyV00reDZPeGxhRGRjd3NNSmlDVWJ0WHdicFFZTXdnTTBwMUVRRkJadkI2QnpyRGFvZklKNkJCSEk9
+http://79.182.67.56:50200/7bfae5ab/R2h2bnU0dS9CUG4rK2JCQUJwU0RQT3BrTFIycGdaOUtZRm1RbjVnQ0hpdUhqMllEOXpFM1dESGxvL0cvalh3a0dXaE1MdTdxNHR2NHlyWGFBM1B0Rzc1NGtWcWpyRDdldURkaW8yejBZZjQ9
 #EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 2 S2
 http://185.177.228.168:49822/7bfae5ab/cXVWZU00aUJzNTl4SVJycndVQms1c21SS21oMzlpY0hpMUpFYzQ3QmJTUzYzRytQWTJiZ2U3MW9HTVptYThZRmJEblBtTW1sL25PVER1NWVzNnVGc29IU2ZMQTR2SHFwZ3FabDdDU3dsdzg9
 #EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 3 S2
@@ -2232,7 +2232,7 @@ http://sofinet.store:80/195856168121914/2314770066/56533
 http://sofinet.store:80/195856168121914/2314770066/311118
 #EXTINF:-1 tvg-id="canalpluspremierleague.fr" tvg-name="FR - CANAL+ PREMIER LEAGUE HEVC" tvg-logo="https://go4.pw/FRANCE/canalpre.png" group-title="EU | FR | CANAL+ SPORTS",FR - CANAL+ PREMIER LEAGUE HEVC | 🌟 FREE IPTV WORLD 🌟
 http://sofinet.store:80/195856168121914/2314770066/203880
-#EXTINF:-1 tvg-id="beinsports1.fr" tvg-name="FR - BEIN SPORTS 1 SD " tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_1.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 1 SD | 🌟 FREE IPTV WORLD 🌟
+#EXTINF:-1 tvg-id="beinsports1.fr" tvg-name="FR - BEIN SPORTS 1 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_1.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 1 SD
 http://sofinet.store:80/195856168121914/2314770066/56544
 #EXTINF:-1 tvg-id="beinsports2.fr" tvg-name="FR - BEIN SPORTS 2 SD " tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="EU | FR | SPORTS",FR - BEIN SPORTS 2 SD | 🌟 FREE IPTV WORLD 🌟
 http://sofinet.store:80/195856168121914/2314770066/56543
@@ -2240,3 +2240,261 @@ http://sofinet.store:80/195856168121914/2314770066/56543
 http://sofinet.store:80/195856168121914/2314770066/56542
 #EXTINF:-1 tvg-id="infosportplus.fr" tvg-name="FR - INFO SPORT SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/INFOSPORT%2B.png" group-title="EU | FR | SPORTS",FR - INFO SPORT SD | 🌟 FREE IPTV WORLD 🌟
 http://sofinet.store:80/195856168121914/2314770066/56530
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sport 1
+http://193.254.245.14:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhzRzg1MWNKMk1UL2U4bHZyT2hNaE5JdEprcUE5OW00SVdZKytyRjMxbEROTUNRRlVvbkNxZkxyN0p6eUEvdElpYk5HdlZ1RlloL09NNVFIckZRQWV6dXVCdDVuTmtnMWNGVWJCK3pnVjZITE9EWEkrd2hrVFJnVXdsUldKNUJ3Vk56WVVvbkNGYXQrTDJuSkhjRCswMUZGTDhOTzNic1puVzFTUkRUUTA1cHlSSmMvOVRyOWx5WEVwV0NXU1psZjJnPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 2
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhzUUkycHVkd0lHUStSOWdGdXFLK2lhVnE2TjVGN25jbVBkR3VPZmp0bVNBMXFzUmR6N2pWVjhtQk1QVVpJZm4yZWNoNEZhZkMwVTVkOUd5TEtBK2pQcmg4Ti8wYXlOWDBzc2djYkFXcUtIY2hYU2lkM2RFbk5qckJibE83RitlNnFod3FBVFN6cFRIS1VHT25ZZjB3bUFuVWdqRDE5eUdKUnYvcEZHUHhEd1dQdmlrd1JQUkdFVC9tcHpESzc3WldRPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 3
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhzcURBa2VMc0hlZk9uRTFRMGVpbTNpSm93WGs1QWh0eDMxc2ZpQWc2ZFFsSm84SmpuM3U5V3Q4RlFmeS9HVjNUaFFUZEE4bmlPUVlnMVFWQXZ0UVpUT2JQVGR4TVpSLzB0bU81L2tZNGVjZjN3cmtyKzZWSWxWdXhsTUhtNnN5OVNoU3ZxUno0U1pzb1E0NUhuejNMclRLVGVBS0Q1UTV6STJOTjRNUGVGL05XRHU5bEJ3MmpIUU1zcDU1cVQ0VEtnPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 4
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4Zzh1RFFCaUdDR3c0N2loR1BHMlhOazZnY0gyOE0yckFWRjlxdm9WQjVja0dGQ0NwRTlwbHA2UkpRbGVoNUhHaDJlVEdFZlBHaGpKRytJc0NRb3pBVjN6ckpTWVZBQTJaYmlSbGhCWll0djh5MUxiMXA4bnM5Umw1RzZwRU5zQ0lxTmhpeUhOVlNvaWFQMG0yTUhXNUYyU2EraUhqRUUrQUtja2xDa0UyMUEyQWdEV1hTTHQyc2RCMTlad0VQVjhEVStnPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 5
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhsYnErSzRxQzAvcUxFMkVSN1JKN1F4RmdESVhLMFJSMk9VTXFZT0QvUkthaVF2SkFqMXp1RFR5OEo1bHhKenVzZWVCSmIvYkRoZU5kS20xR2V0ZVRTc2VJam1aM1ZUS1ZEOGZGS1QwRUY4MDZRL1ZNUTFZN0doTTJYdnZ3TU5iRnRoeS9Gc3laOGUwcDBLODBiNjhGVkFYZUE4cWkwa0ZhTVE1dTJGdFRoK09lV3VVMllTaHIycEdZL2VBa3Zra2RnPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 7
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4Zzhxd2FMZFJhd2lHTzh4R3FxV0gzcDFSMG5XUTRYc05mNFo4L1JVeW1pQ1FiRERHcTB0cVRrTnhRSlNYSTIvcmpJVVMzRW1zQXFneFpIMWFqaXVLTStnVWNtRml6ZzVJMnF1a1RVVnJxZVNnUFdBbUZsQ1VpbnB2RmFhd1gwZHlaR0c1WUV0RkhqNG5wVU51cWZiYWNOY1lTS1lpTjRWMjdTU2FWYXZORGNXYlMreUtiMkRVT0hvaTM2SFNYcXVaOVN3PT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 8
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhoaTZybTdNbDNNQ0pveER3aTZMejJLMFYzOXZqRGRYRktGYXc3dDJZYXdmVHp6cFk4SDZtN0s1bHU3UVZTdXAvVUhoVjdrd1NTN2ZNWmpRbTZMbVZUeEIyNVlVUTc3WGFYK2N0Z1d3VG44emNrNFFDcDNQaGRJT3U4Y1grSHpMaCs0Ti9wS3Y0ZWM1U05pZlNQcEQ0V0VYMUNDU2FyR3NHakpSeHpYR2RjTjkweHVQUGlaWXJaZFVLSUNwZmFIUmRnPT0
+#EXTINF:-1 group-title="BEIN SPORTS",beIN Sports 9
+http://212.95.46.13:8080/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTWF1VWFiNGFUaDBQRmE3K3pOeFdOVkhaYVYxK05oa1Vhci80Ry9TR3VGQ1VhNURkMWsvTjNLYTIvTFVUZll4ajlKYTdjWm9pV0RyU0RGdjR0bGE1Z01lSHF6WUdtMWk0ODlHczRpWXN4ZzhsVDJkeTVpNStDKzRQUTRuR1NNeDc1NG16TVc3TUR4TUo4WUpWRGdEOFlSSi9Ka1NiUUprU0FPTGx0ODlseUl3bDZMS0ZRa1NRTHlkem83emkxUXZ6S2xuU2dyYityQVd3OHBrUCtZb1VIUFNOcGY3MWlZTWtKL0trTkVGOFdHRk1GZlNIcHc4STBsS0VVVTMwbFN2RnkxVHdwMU9ZTmp5VTVhcmg2MUR0Qm5JRStyeENJMmFRcitvZUFHcXl5L0l3PT0
+#EXTINF:-1 tvg-id="NBN.lb@SD" tvg-logo="https://i.imgur.com/EefFcIk.png" group-title="Lebanon",NBN (480p)
+https://93-115-18-51.nip.io/playback/live.m3u8
+#EXTINF:-1 tvg-id="NewsoftheWorld.us@Arabic" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="News",News of the World Arabic (720p)
+https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+#EXTINF:-1 tvg-id="NickJrArabia.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Kids",Nick Jr. Arabia (1080p)
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Kids",Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE 2 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487853.ts
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE 4 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487855.ts
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE 5 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487856.ts
+#EXTINF:-1 group-title="FR SD",|FR| M6 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487857.ts
+#EXTINF:-1 group-title="FR SD",|FR| 6TER SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487858.ts
+#EXTINF:-1 group-title="FR SD",|FR| TF1 SERIES ET FILMS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487859.ts
+#EXTINF:-1 group-title="FR SD",|FR| TFX SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487860.ts
+#EXTINF:-1 group-title="FR SD",|FR| RTL9 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487861.ts
+#EXTINF:-1 group-title="FR SD",|FR| TEVA SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487862.ts
+#EXTINF:-1 group-title="FR SD",|FR| TMC SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487863.ts
+#EXTINF:-1 group-title="FR SD",|FR| W9 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487865.ts
+#EXTINF:-1 group-title="FR SD",|FR| ARTE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487866.ts
+#EXTINF:-1 group-title="FR SD",|FR| NOVELAS TV SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487867.ts
+#EXTINF:-1 group-title="FR SD",|FR| CSTAR SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487868.ts
+#EXTINF:-1 group-title="FR SD",|FR| LA CHAINE METEO SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487869.ts
+#EXTINF:-1 group-title="FR SD",|FR| TLC SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487873.ts
+#EXTINF:-1 group-title="FR SD",|FR| TF1 +1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665430.ts
+#EXTINF:-1 group-title="FR SD",|FR| RTS UN SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665441.ts
+#EXTINF:-1 group-title="FR SD",|FR| RTS DEUX SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665442.ts
+#EXTINF:-1 group-title="FR SD",|FR| T18 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665446.ts
+#EXTINF:-1 group-title="FR SD",|FR| Voyage SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665463.ts
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE 3 NOA
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/709636.ts
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE INFO SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487934.ts
+#EXTINF:-1 group-title="FR SD",|FR| EURONEWS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487936.ts
+#EXTINF:-1 group-title="FR SD",|FR| BFM SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487937.ts
+#EXTINF:-1 group-title="FR SD",|FR| BFM 2 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487938.ts
+#EXTINF:-1 group-title="FR SD",|FR| BFM BUSINESS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487939.ts
+#EXTINF:-1 group-title="FR SD",|FR| LCI SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487945.ts
+#EXTINF:-1 group-title="FR SD",|FR| LCP SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487946.ts
+#EXTINF:-1 group-title="FR SD",|FR| I24 NEWS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487947.ts
+#EXTINF:-1 group-title="FR SD",|FR| CNEWS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/487948.ts
+#EXTINF:-1 group-title="FR SD",|FR| TV5 MONDE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/666806.ts
+#EXTINF:-1 group-title="FR SD",|FR| FRANCE 24 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/666805.ts
+#EXTINF:-1 group-title="FR SD",|FR| CNN SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/666796.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISNEY CHANNEL SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489182.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISNEY CHANNEL+1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489183.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISNEY JR SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489184.ts
+#EXTINF:-1 group-title="FR SD",|FR| NICKELODEON SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489185.ts
+#EXTINF:-1 group-title="FR SD",|FR| NICKELODEON +1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489186.ts
+#EXTINF:-1 group-title="FR SD",|FR| NICKELODEON JR SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489187.ts
+#EXTINF:-1 group-title="FR SD",|FR| NICKELODEON 4TEEN SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489188.ts
+#EXTINF:-1 group-title="FR SD",|FR| CARTOON NETWORK SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489189.ts
+#EXTINF:-1 group-title="FR SD",|FR| BOOMERANG SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489190.ts
+#EXTINF:-1 group-title="FR SD",|FR| DREAMWORKS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489191.ts
+#EXTINF:-1 group-title="FR SD",|FR| PIWI+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489192.ts
+#EXTINF:-1 group-title="FR SD",|FR| TIJI SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489193.ts
+#EXTINF:-1 group-title="FR SD",|FR| TELETOON+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489194.ts
+#EXTINF:-1 group-title="FR SD",|FR| TELETOON+1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489195.ts
+#EXTINF:-1 group-title="FR SD",|FR| GULLI SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489196.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL J SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489197.ts
+#EXTINF:-1 group-title="FR SD",|FR| GAME ONE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489198.ts
+#EXTINF:-1 group-title="FR SD",|FR| MANGAS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489199.ts
+#EXTINF:-1 group-title="FR SD",|FR| J-ONE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489200.ts
+#EXTINF:-1 group-title="FR SD",|FR| WARNER TV NEXT SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489201.ts
+#EXTINF:-1 group-title="FR SD",|FR| CARTOONITO SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489202.ts
+#EXTINF:-1 group-title="FR SD",|FR| GAMETOON SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489203.ts
+#EXTINF:-1 group-title="FR SD",|FR| DUCK TV SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489204.ts
+#EXTINF:-1 group-title="FR SD",|FR| AUTO+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488000.ts
+#EXTINF:-1 group-title="FR SD",|FR| INFOSPORT+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488001.ts
+#EXTINF:-1 group-title="FR SD",|FR| L&#039;EQUIPE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488002.ts
+#EXTINF:-1 group-title="FR SD",|FR| EUROSPORT 1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488003.ts
+#EXTINF:-1 group-title="FR SD",|FR| EUROSPORT 2 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488004.ts
+#EXTINF:-1 group-title="FR SD",|FR| EQUIDIA SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488005.ts
+#EXTINF:-1 group-title="FR SD",|FR| AUTOMOTO SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488010.ts
+#EXTINF:-1 group-title="FR SD",|FR| MOTORVISION SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488011.ts
+#EXTINF:-1 group-title="FR SD",|FR| W-SPORT SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488013.ts
+#EXTINF:-1 group-title="FR SD",|FR| BEIN SPORT 1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488043.ts
+#EXTINF:-1 group-title="FR SD",|FR| BEIN SPORT 2 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488044.ts
+#EXTINF:-1 group-title="FR SD",|FR| BEIN SPORT 3 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/488045.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ SPORT 360 HD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489050.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489052.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ CINEMA SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489053.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ GRAND ECRAN SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489054.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ KIDS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489056.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ DOCS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489058.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ CLAIR SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665171.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ FOOT SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489057.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ CINEMA SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489419.ts
+#EXTINF:-1 group-title="FR SD",|FR| CANAL+ GRAND ECRAN SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489420.ts
+#EXTINF:-1 group-title="FR SD",|FR| CINE+ EMOTION SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489422.ts
+#EXTINF:-1 group-title="FR SD",|FR| CINE+ FAMILY SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489423.ts
+#EXTINF:-1 group-title="FR SD",|FR| CINE+ FRISSON SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489424.ts
+#EXTINF:-1 group-title="FR SD",|FR| CINE+ CLASSIC SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489425.ts
+#EXTINF:-1 group-title="FR SD",|FR| CINE+ FESTIVAL SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489426.ts
+#EXTINF:-1 group-title="FR SD",|FR| TCM CINEMA SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489429.ts
+#EXTINF:-1 group-title="FR SD",|FR| ACTION SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489432.ts
+#EXTINF:-1 group-title="FR SD",|FR| POLAR+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489249.ts
+#EXTINF:-1 group-title="FR SD",|FR| SERIE CLUB SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489250.ts
+#EXTINF:-1 group-title="FR SD",|FR| 13EME RUE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489251.ts
+#EXTINF:-1 group-title="FR SD",|FR| TV BREIZH SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489253.ts
+#EXTINF:-1 group-title="FR SD",|FR| RMC STORY SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489255.ts
+#EXTINF:-1 group-title="FR SD",|FR| COMEDIE+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489257.ts
+#EXTINF:-1 group-title="FR SD",|FR| COMEDY CENTRAL SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489258.ts
+#EXTINF:-1 group-title="FR SD",|FR| PARIS PREMIER SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489259.ts
+#EXTINF:-1 group-title="FR SD",|FR| E! ENTERTAINTMENT SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489260.ts
+#EXTINF:-1 group-title="FR SD",|FR| WARNER SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489261.ts
+#EXTINF:-1 group-title="FR SD",|FR| AB1 SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489262.ts
+#EXTINF:-1 group-title="FR SD",|FR| BET SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489263.ts
+#EXTINF:-1 group-title="FR SD",|FR| SYFY SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489252.ts
+#EXTINF:-1 group-title="FR SD",|FR| Crime District SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489310.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISCOVERY SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489311.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISCOVERY ID SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489312.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISCOVERY SCIENCE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665268.ts
+#EXTINF:-1 group-title="FR SD",|FR| DISCOVERY FAMILLY SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/665269.ts
+#EXTINF:-1 group-title="FR SD",|FR| NATIONAL GEO SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489313.ts
+#EXTINF:-1 group-title="FR SD",|FR| NAT GEO WILD SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489314.ts
+#EXTINF:-1 group-title="FR SD",|FR| HISTOIRE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489315.ts
+#EXTINF:-1 group-title="FR SD",|FR| TOUTE L&#039;HISTOIRE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489316.ts
+#EXTINF:-1 group-title="FR SD",|FR| PLANETE+ SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489317.ts
+#EXTINF:-1 group-title="FR SD",|FR| PLANETE+ CRIME SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489318.ts
+#EXTINF:-1 group-title="FR SD",|FR| TREK SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489319.ts
+#EXTINF:-1 group-title="FR SD",|FR| SEASONS SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489320.ts
+#EXTINF:-1 group-title="FR SD",|FR| SCIENCES &amp; VIE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489321.ts
+#EXTINF:-1 group-title="FR SD",|FR| USHUAIA TV SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489322.ts
+#EXTINF:-1 group-title="FR SD",|FR| ANIMAUX SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489323.ts
+#EXTINF:-1 group-title="FR SD",|FR| CHASSE et PECHE SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489324.ts
+#EXTINF:-1 group-title="FR SD",|FR| MUSEUM SD
+http://watchtivo-4k.com/vLTZUxPSad/GL5M5gkSDN/489325.ts
